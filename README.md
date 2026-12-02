@@ -8,6 +8,7 @@ I design, implement, and optimize software from embedded systems and client appl
  
 I build practical tools for agents, developer workflows, Microsoft 365 automation, GitHub ergonomics, and oddly useful local utilities.
  
+- 🥤 [soda](https://github.com/supermem613/soda) - Agent-first version control for Git repos, with chunk-level changelists, branchless streams, and JSON output.
 - 🧰 [atrium](https://github.com/supermem613/atrium) - Agent-first MCP wrapper for running CLIs with structured JSON results.
 - 🖍️ [humanizer](https://github.com/supermem613/humanizer) - PowerShell helper that pretty-prints and colorizes JSON from wrapped CLIs while preserving raw output for agents, pipes, and redirects.
 - 🎞️ [silmaril](https://github.com/supermem613/silmaril) - No-frills Markdown-to-slides pipeline that builds deterministic, offline HTML decks for engineers.
