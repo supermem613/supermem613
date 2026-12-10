@@ -16,6 +16,7 @@ I build practical tools for agents, developer workflows, Microsoft 365 automatio
 - ⚗️ [forge](https://github.com/supermem613/forge) - Local-first CLI harness for paired control/variant experiments with reusable runbooks, scoring, judging, and reports.
 - 🔎 [xray](https://github.com/supermem613/xray) - Markdown and code search CLI with bundled ripgrep and agent-safe JSON output.
 - 🥋 [bankai](https://github.com/supermem613/bankai) - Agentic orchestration engine for reliable dev-loop, test, and tool workflows.
+- ⚖️ [lawgiver](https://github.com/supermem613/lawgiver) - Datalog policy engine for code, docs, and AI coding agents, with deterministic checks and CLI hooks.
 - 🧭 [rotunda](https://github.com/supermem613/rotunda) - Sync AI agent skills, extensions, hooks, agents, and settings across machines.
 - 🪪 [reflux](https://github.com/supermem613/reflux) - Per-identity GitHub credential router for Windows.
 - 🧳 [marshal](https://github.com/supermem613/marshal) - Provision a full CLI tool fleet from one manifest.
