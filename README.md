@@ -8,15 +8,16 @@ I design, implement, and optimize software from embedded systems and client appl
  
 I build practical tools for agents, developer workflows, Microsoft 365 automation, GitHub ergonomics, and oddly useful local utilities.
  
+- ⚖️ [lawgiver](https://github.com/supermem613/lawgiver) - Datalog policy engine for code, docs, and AI coding agents, with deterministic checks and CLI hooks.
 - 🥤 [soda](https://github.com/supermem613/soda) - Agent-first version control for Git repos, with chunk-level changelists, branchless streams, and JSON output.
 - 🧰 [atrium](https://github.com/supermem613/atrium) - Agent-first MCP wrapper for running CLIs with structured JSON results.
 - 🖍️ [humanizer](https://github.com/supermem613/humanizer) - PowerShell helper that pretty-prints and colorizes JSON from wrapped CLIs while preserving raw output for agents, pipes, and redirects.
 - 🎞️ [silmaril](https://github.com/supermem613/silmaril) - No-frills Markdown-to-slides pipeline that builds deterministic, offline HTML decks for engineers.
+- 🔮 [PSychic](https://github.com/supermem613/psychic) - Give PowerShell a sixth sense. Preview files, pipeline results, and the effects of commands before you press Enter.
 - 📡 [uhura](https://github.com/supermem613/uhura) - Local bridge for routing prompts and replies between visible Copilot CLI sessions and local clients.
 - ⚗️ [forge](https://github.com/supermem613/forge) - Local-first CLI harness for paired control/variant experiments with reusable runbooks, scoring, judging, and reports.
 - 🔎 [xray](https://github.com/supermem613/xray) - Markdown and code search CLI with bundled ripgrep and agent-safe JSON output.
 - 🥋 [bankai](https://github.com/supermem613/bankai) - Agentic orchestration engine for reliable dev-loop, test, and tool workflows.
-- ⚖️ [lawgiver](https://github.com/supermem613/lawgiver) - Datalog policy engine for code, docs, and AI coding agents, with deterministic checks and CLI hooks.
 - 🧭 [rotunda](https://github.com/supermem613/rotunda) - Sync AI agent skills, extensions, hooks, agents, and settings across machines.
 - 🪪 [reflux](https://github.com/supermem613/reflux) - Per-identity GitHub credential router for Windows.
 - 🧳 [marshal](https://github.com/supermem613/marshal) - Provision a full CLI tool fleet from one manifest.
